@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Tribute to My Incredible Mummy</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use a warm, loving theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-pink': '#f06292', // Light Pink
+                        'secondary-rose': '#e57373', // Light Rose
+                        'bg-soft': '#fffde7', // Creamy background
+                        'text-dark': '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'], // A more elegant font for titles
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                    },
+                    animation: {
+                        fadeInUp: 'fadeInUp 1s ease-out',
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for a polished look */
+        .card {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .ribbon {
+            position: absolute;
+            top: 0;
+            right: 0;
+            border-bottom: 50px solid transparent;
+            border-right: 50px solid #f06292;
+            width: 0;
+            height: 0;
+        }
+    </style>
+</head>
+<body class="bg-bg-soft text-text-dark min-h-screen p-4 sm:p-8 font-sans flex flex-col items-center">
+
+    <!-- Header Section -->
+    <header class="w-full max-w-4xl text-center mb-12 animate-fadeInUp">
+        <h1 class="text-6xl sm:text-7xl font-serif text-primary-pink font-bold mt-8 mb-4">
+            My Everything, My Mummy
+        </h1>
+        <p class="text-lg sm:text-xl text-secondary-rose italic">
+            A small tribute for the biggest heart I know.
+        </p>
+    </header>
+
+    <!-- Main Appreciation Card -->
+    <main class="w-full max-w-3xl">
+        <div class="card bg-white p-8 sm:p-10 rounded-xl shadow-2xl space-y-8 animate-fadeInUp delay-200">
+
+            <!-- General Appreciation -->
+            <section>
+                <h2 class="text-3xl font-serif text-primary-pink border-b-2 border-primary-pink pb-3 mb-4">
+                    For Your Hard Work and Dedication
+                </h2>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    Mummy, it's impossible to count the hours, the sacrifices, and the effort you've poured into our family. Your hard work has always been the foundation of our stability and happiness. Thank you for never giving up and for always putting us first.
+                </p>
+            </section>
+
+            <!-- Specific Contributions -->
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                
+                <!-- Fees/Education -->
+                <div class="p-4 bg-primary-pink bg-opacity-10 rounded-lg transform hover:scale-105 transition duration-300">
+                    <p class="text-3xl mb-2" role="img" aria-label="Graduation Cap">🎓</p>
+                    <h3 class="font-bold text-secondary-rose text-xl mb-1">My Education</h3>
+                    <p class="text-sm text-gray-700">Thank you for working tirelessly to pay my fees and ensure I have the best opportunities to learn and grow.</p>
+                </div>
+
+                <!-- Computer Lessons -->
+                <div class="p-4 bg-secondary-rose bg-opacity-10 rounded-lg transform hover:scale-105 transition duration-300">
+                    <p class="text-3xl mb-2" role="img" aria-label="Laptop">💻</p>
+                    <h3 class="font-bold text-primary-pink text-xl mb-1">My Future Skills</h3>
+                    <p class="text-sm text-gray-700">The investment in my computer lessons is invaluable. You preparing me for the future, and I am eternally grateful.</p>
+                </div>
+
+                <!-- Provision -->
+                <div class="p-4 bg-primary-pink bg-opacity-10 rounded-lg transform hover:scale-105 transition duration-300">
+                    <p class="text-3xl mb-2" role="img" aria-label="House and Heart">🏠❤️</p>
+                    <h3 class="font-bold text-secondary-rose text-xl mb-1">Providing for Us</h3>
+                    <p class="text-sm text-gray-700">For every meal, every comfort, and every necessity—thank you for providing for our family with such boundless love.</p>
+                </div>
+            </section>
+
+            <!-- Role Model Section -->
+            <section class="bg-secondary-rose bg-opacity-20 p-6 rounded-lg border-l-4 border-secondary-rose">
+                <h2 class="text-2xl font-serif text-secondary-rose mb-3">
+                    My Role Model
+                </h2>
+                <p class="text-lg italic text-gray-800">
+                    You are not just my mother; you are my greatest role model. Your strength, resilience, kindness, and unwavering commitment have taught me everything important in life. I strive every day to be as incredible as you are.
+                </p>
+            </section>
+
+            <!-- Conclusion/Sign-off -->
+            <footer class="text-center pt-6 border-t border-gray-200">
+                <p class="text-xl font-bold text-primary-pink mb-2">
+                    I love you more than words can say.
+                </p>
+                <p class="text-lg italic text-gray-600">
+                    With all my love and deepest thanks,
+                    <br>
+                    Your loving child, AMAL LEWI
+                </p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Footer for context -->
+    <footer class="mt-8 text-center text-sm text-gray-500 w-full max-w-4xl">
+        <p>This tribute was made with love and gratitude.</p>
+    </footer>
+
+</body>
+</html>
